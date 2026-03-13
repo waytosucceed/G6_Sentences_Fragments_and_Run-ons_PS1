@@ -1,0 +1,230 @@
+{
+  "heading": "G6_Sentence, Fragments, and Run-ons(MCQs)",
+  "topics": [
+    {
+      "heading": "Sentence, Fragments, and Run-ons(MCQs)",
+      "questions": [
+  
+  {
+    "questionNo": 1,
+    "question": ["Which of the following is a complete sentence?"],
+    "options": [
+      { "text": "Jumped over the lazy dog." },
+      { "text": "The quick brown fox." },
+      { "text": "The quick brown fox jumped over the lazy dog." },
+      { "text": "Over the lazy dog." }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 2,
+    "question": ["Identify the fragment:"],
+    "options": [
+      { "text": "The sun rises in the east." },
+      { "text": "Every morning at dawn." },
+      { "text": "Birds chirp loudly." },
+      { "text": "Clouds float in the sky." }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 3,
+    "question": ["Which sentence is a run-on?"],
+    "options": [
+      { "text": "I woke up early I made breakfast." },
+      { "text": "I woke up early, and I made breakfast." },
+      { "text": "I woke up early. I made breakfast." }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 4,
+    "question": ["How can you fix this fragment: \"Riding a bicycle\"?"],
+    "options": [
+      { "text": "Add a full stop at the end." },
+      { "text": "Add a subject and verb: \"John is riding a bicycle.\"" },
+      { "text": "Remove \"a bicycle.\"" },
+      { "text": "Change \"riding\" to \"rode.\"" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 5,
+    "question": ["Identify the complete sentence:"],
+    "options": [
+      { "text": "After the rain stopped." },
+      { "text": "Suddenly, without warning." },
+      { "text": "The rainbow appeared in the sky." },
+      { "text": "Beautiful colour arching." }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 6,
+    "question": ["Which is a fragment?"],
+    "options": [
+      { "text": "The cake tastes delicious." },
+      { "text": "She baked it yesterday." },
+      { "text": "With chocolate frosting." },
+      { "text": "Everyone enjoyed a slice of the cake." }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 7,
+    "question": ["How can you fix this fragment: \"Because the car broke down\"?"],
+    "options": [
+      { "text": "Add a full stop at the end." },
+      { "text": "Remove \"Because.\"" },
+      { "text": "Add an independent clause: \"Because the car broke down, we were late.\"" },
+      { "text": "Change \"broke\" to \"breaks.\"" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 8,
+    "question": ["Which sentence uses correct punctuation to avoid a run-on sentence?"],
+    "options": [
+      { "text": "It was raining heavily we decided to stay indoors." },
+      { "text": "It was raining heavily, so we decided to stay indoors." }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 9,
+    "question": ["Identify the complete sentence:"],
+    "options": [
+      { "text": "In the blink." },
+      { "text": "Faster than lightning." },
+      { "text": "The cheetah ran across the savanna." },
+      { "text": "Quickly and gracefully." }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 10,
+    "question": ["Which is a fragment?"],
+    "options": [
+      { "text": "Before the opening credits." },
+      { "text": "We arrived just in time." },
+      { "text": "The movie starts at eight." },
+      { "text": "The theatre was packed." }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 11,
+    "question": ["Identify the run-on sentence:"],
+    "options": [
+      { "text": "The sun set the stars came out." },
+      { "text": "The sun set, and the stars came out." },
+      { "text": "The sun set. The stars came out." }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 12,
+    "question": ["How can you fix this fragment:<br> \"Laughing at the joke\"?"],
+    "options": [
+      { "text": "Add a full stop at the end." },
+      { "text": "Add a subject: \"The children were laughing at the joke.\"" },
+      { "text": "Remove \"at the joke.\"" },
+      { "text": "Change \"laughing\" to \"laughed.\"" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 13,
+    "question": ["Identify the complete sentence:"],
+    "options": [
+      { "text": "Under the old oak tree." },
+      { "text": "Leaves rustling in the wind." },
+      { "text": "The squirrel gathered acorns for winter." },
+      { "text": "With its bushy tail." }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 14,
+    "question": ["Which is a fragment?"],
+    "options": [
+      { "text": "The baby cried loudly." },
+      { "text": "Mom picked her up." },
+      { "text": "To calm her down." },
+      { "text": "She stopped crying eventually." }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 15,
+    "question": ["Identify the run-on sentence:"],
+    "options": [
+      { "text": "The alarm rang loudly I jumped out of bed." },
+      { "text": "The alarm rang loudly, and I jumped out of bed." }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 16,
+    "question": ["How can you fix this fragment: \"While eating breakfast\"?"],
+    "options": [
+      { "text": "Add a full stop at the end." },
+      { "text": "Add an independent clause: \"While eating breakfast, I read the newspaper.\"" },
+      { "text": "Remove \"While.\"" },
+      { "text": "Change \"eating\" to \"ate.\"" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 17,
+    "question": ["Identify the complete sentence:"],
+    "options": [
+      { "text": "After the long journey." },
+      { "text": "But happy travellers." },
+      { "text": "The hikers reached the mountain summit." },
+      { "text": "Finally, at last." }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 18,
+    "question": ["What does the word companionship mean in the sentence, “The dog gave me great companionship when I was feeling lonely”?"],
+    "options": [
+      { "text": "Being very rich" },
+      { "text": "Being with someone in a friendly way and not feeling alone" },
+      { "text": "Being tired after playing with friends" },
+      { "text": "Being noisy in a close room" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 19,
+    "question": ["Which sentence uses the word beneficial correctly?"],
+    "options": [
+      { "text": "The broken chair is beneficial to sit on." },
+      { "text": "Watching television all night is beneficial." },
+      { "text": "Drinking clean water every day is beneficial to your health." },
+      { "text": "Losing your bag is beneficial for school." }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 20,
+    "question": ["In which sentence does relies mean “depends on”?" ],
+    "options": [
+      { "text": "The chair relies in the corner." },
+      { "text": "She relies on her teacher to explain the lesson." },
+      { "text": "The bird relies over the tree." },
+      { "text": "The bag relies under the table." }
+    ],
+    "answer": 1
+  }
+
+]
+
+
+
+
+    }
+  ]
+}
